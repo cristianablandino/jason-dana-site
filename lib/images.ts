@@ -1,6 +1,6 @@
 // Drop your real photos into /public/images and update the paths here.
 export const images = {
-  homeHero: "/images/Jason-landingpage.jpeg",
+  homeHeroArt: "/images/home-hero.png",
   homeClinician: "/images/mygoal.jpg",
   office: "/images/office.jpg",
   specializationsHero: "/images/young.jpg",
