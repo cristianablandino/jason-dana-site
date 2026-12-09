@@ -29,10 +29,11 @@ export default function GettingStarted() {
           <span className="icon-disc"><IconCard /></span>
           <h2>Insurance & Fees</h2>
           <p>
-            I am currently working exclusively <strong>out-of-network</strong> from insurance plans. However, I offer <strong>courtesy billing</strong> to handle submitting claims to your insurance for plans with out-of-network benefits.
+            I am currently In-Network with Aetna New York plans and in the process of getting credentialed with Aetna in New Jersey. For all plans I am not in network with, I can provide you an estimate of what your session fees would be after going through your plan’s out of network benefits. If your plan has out of network benefits I can provide you with superbills for our sessions which you can submit to your insurance company for reimbursement. 
+            If you would like more information on what your out of pocket costs will be for working with me, feel free to schedule a free consultation or submit a contact form and we can discuss. 
           </p>
           <p className="fee-lines">
-            <span>Standard session fee: $200</span>
+            <span>Standard 45min session fee: $175</span>
             <span>Sliding scale available</span>
           </p>
         </section>
