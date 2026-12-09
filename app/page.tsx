@@ -3,6 +3,7 @@ import { IconSprout, IconWind, IconSunrise } from "@/components/Icons";
 import { images } from "@/lib/images";
 import { posts, author, formatDate } from "@/lib/posts";
 import ContactSection from "@/components/ContactSection";
+import BookButton from "@/components/BookButton";
 
 export default function Home() {
   return (
