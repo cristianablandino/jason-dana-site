@@ -104,6 +104,7 @@ export default function Home() {
       <section className="cta-band">
         <h2 className="sans">Ready When You Are</h2>
         <BookButton>Book a free consultation</BookButton>
+      </section>
       
   <ContactSection />
     </>
