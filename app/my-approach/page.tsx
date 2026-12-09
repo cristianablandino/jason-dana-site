@@ -4,6 +4,7 @@ import PageHero from "@/components/PageHero";
 import ContactSection from "@/components/ContactSection";
 import { images } from "@/lib/images";
 import { IconPerson, IconReed, IconSignpost, IconMountain } from "@/components/Icons";
+import BookButton from "@/components/BookButton";
 
 export const metadata: Metadata = { title: "My Approach" };
 
