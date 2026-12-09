@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Inter, Newsreader } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -23,6 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <BackToTop />
+        <Script src="https://widget-cdn.simplepractice.com/assets/integration-1.0.js" strategy="afterInteractive" />
       </body>
     </html>
   );
