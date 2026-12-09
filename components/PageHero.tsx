@@ -1,10 +1,11 @@
 import Link from "next/link";
+import BookButton from "@/components/BookButton";
 import { images } from "@/lib/images";
 
 type Props = {
   title: string;
   text: string;
-  primary?: { label: string; href: string };
+  primary?: { label: string; href?: string };
   secondary?: { label: string; href: string };
   image?: string;
   imagePosition?: string;
@@ -13,8 +14,8 @@ type Props = {
 export default function PageHero({
   title,
   text,
-  primary = { label: "Schedule free consultation", href: "/getting-started#contact" },
-  secondary = { label: "My approach", href: "/my-approach" }, 
+  primary = { label: "Schedule free consultation" },
+  secondary = { label: "My Approach", href: "/my-approach" },
   image = images.office,
   imagePosition,
 }: Props) {
@@ -25,16 +26,16 @@ export default function PageHero({
           <h1 className="serif">{title}</h1>
           <p>{text}</p>
           <div className="btn-row">
-            <Link href={primary.href} className="btn btn-primary">{primary.label}</Link>
+            <BookButton>{primary.label}</BookButton>
             <Link href={secondary.href} className="btn btn-secondary">{secondary.label}</Link>
           </div>
         </div>
-        <img 
-          className="page-hero-photo" 
-          src={image} 
-          alt="A calm therapy office with two armchairs and plants" 
+        <img
+          className="page-hero-photo"
+          src={image}
+          alt="A calm therapy office with two armchairs and plants"
           style={{ objectPosition: imagePosition }}
-          />
+        />
       </div>
     </section>
   );
