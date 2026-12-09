@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <>
       <section className="home-hero">
-        <img src={images.homeHero} alt="" className="home-hero-bg" />
+        <img src={images.homeHeroArt} alt="Jason Dana, LCSW" className="home-hero-art" />
         <div className="home-hero-copy">
           <h1 className="serif">Feel better,<br />live authentically</h1>
           <p>
