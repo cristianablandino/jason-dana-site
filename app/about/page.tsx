@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { images } from "@/lib/images";
 import ContactSection from "@/components/ContactSection";
+import BookButton from "@/components/BookButton";
 
 export const metadata: Metadata = { title: "About" };
 
