@@ -15,7 +15,7 @@ export default function Home() {
             Jason Dana offers research-backed psychotherapy to help you feel better and live a life you are proud of.
           </p>
           <div className="btn-row">
-            <Link href="/getting-started" className="btn btn-primary">Book a free consultation</Link>
+            <BookButton>Book a free consultation</BookButton>
             <Link href="/getting-started" className="btn btn-secondary">Getting started</Link>
           </div>
                     <div className="license-badge">
@@ -48,7 +48,7 @@ export default function Home() {
           </article>
         </div>
         <div className="btn-row center">
-          <Link href="/contact" className="btn btn-primary">Book a free consultation</Link>
+          <BookButton>Book a free consultation</BookButton>
           <Link href="/specializations" className="btn btn-secondary">Learn more</Link>
         </div>
       </section>
@@ -103,8 +103,7 @@ export default function Home() {
 
       <section className="cta-band">
         <h2 className="sans">Ready When You Are</h2>
-        <Link href="/getting-started#contact" className="btn btn-primary">Book a free consultation</Link>
-      </section>
+        <BookButton>Book a free consultation</BookButton>
       
   <ContactSection />
     </>
