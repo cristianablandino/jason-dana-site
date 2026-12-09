@@ -37,7 +37,7 @@ export const footerColumns = [
     links: [
       { label: "Insurance and fees", href: "/getting-started#fees" },
       { label: "Cancellation policy", href: "/getting-started#cancellation" },
-      { label: "Free consultation", href: "/getting-started#contact" },
+      { label: "Free consultation", href: "https://jason-dana.clientsecure.me" },
     ],
   },
 ];
