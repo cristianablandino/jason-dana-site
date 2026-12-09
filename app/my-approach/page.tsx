@@ -62,7 +62,7 @@ export default function MyApproach() {
         </div>
 
         <div className="btn-row center">
-          <Link href="/getting-started#contact" className="btn btn-primary">Book a free consultation</Link>
+          <BookButton>Book a free consultation</BookButton>
           <Link href="/getting-started" className="btn btn-secondary">Getting started</Link>
         </div>
       </section>
