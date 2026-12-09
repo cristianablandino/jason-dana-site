@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import ContactSection from "@/components/ContactSection";
+import BookButton from "@/components/BookButton";
 import { images } from "@/lib/images";
 
 export const metadata: Metadata = { title: "Specializations" };
